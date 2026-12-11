@@ -1,0 +1,22 @@
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+*.egg-info/
+
+# Veri setleri
+data/
+*.parquet
+
+# Gereksiz dosyalar
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+
+# Egitilmis model dosyalari
+modeller/
